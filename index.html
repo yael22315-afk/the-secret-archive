@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>The Secret Archive</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ <div id="pantallaInicio" class="pantalla">
+
+     <h1>The Secret Archive</h1>
+
+     <h2>Confidential Memory System</h2>
+
+     <p id="estado">Awaiting initialization...</p>
+
+     <button id="btnInicio">INITIALIZE</button>
+
+     <div id="barra">
+
+         <div id="progreso"></div>
+
+     </div>
+
+     <p id="porcentajeTexto">0%</p>
+
+     <p id="actividad">Preparing System...</p>
+
+ </div>
+
+ <div id="login" class="pantalla oculto">
+
+     <h1>The Secret Archive</h1>
+
+     <h2>Secure Access</h2>
+
+     <input id="usuario" type="text" placeholder="Username">
+
+     <input id="password" type="password" placeholder="Password">
+
+     <button id="btnLogin">ACCESS SYSTEM</button> 
+
+     <p id="mensajeLogin"></p>
+
+ </div>
+
+ <div id="archiveCore" class="oculto">
+
+    <h3>ARCHIVE CORE v0.1</h3>
+
+    <p id="mensajeCore"></p>
+    
+ </div>
+ <div id="panel" class="pantalla oculto">
+
+     <div id="reloj">
+
+        <p id="fecha"></p>
+
+        <p id="hora"></p>
+        
+     </div>
+
+     <h1>THE SECRET ARCHIVE</h1>
+
+     <h2>MAIN TERMINAL</h2>
+
+     <div id="terminal"></div>
+
+
+
+     <div id="carpeta" class="oculto">
+
+         <h2>TOP SECRET</h2>
+
+         <p>CASE FILE 001 <span id="marcaLeido"></span></p>
+
+         <p>ACCESS LEVEL: ALFA <span id="estadoCarpeta">NEW</span> </p>
+
+     </div>
+
+     </div>
+     <div id="documento" class="oculto">
+
+         <h2>CLASSIFIED DOCUMENT</h2>
+
+         <hr>
+
+         <p id="carta"></p>
+
+     </div>
+
+     <script src="script.js"></script>
+
+</body>
+
+</html>
